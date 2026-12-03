@@ -17,7 +17,7 @@ int main(){
 
         if((int)c >= 'A' && (int)c <= 'Z'){ c ^= 32; };
 
-        if(c < 'a' && c > 'z'){ continue; }
+        if(c < 'a' || c > 'z'){ continue; }
 
         switch (c) {
             case 'a':
